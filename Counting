@@ -1,0 +1,18 @@
+//Counting
+#include <stdio.h>
+/* Include other headers as needed */
+int main()
+{
+int n,N,count=0;
+    scanf("%d",&n);
+for(int i=1;i<=n;i++)
+{
+    scanf("%d",&N);
+    if(N>=50){
+        count++;
+    }
+}
+    printf("%d",count);
+    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
+    return 0;
+}
